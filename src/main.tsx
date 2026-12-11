@@ -10,7 +10,7 @@ import './styles/index.scss';
 configure({ isolateGlobalState: true });
 
 // Perform version check FIRST - before any other operations
-performVersionCheck();
+//performVersionCheck();
 
 // Removed AnalyticsInitializer() call - analytics dependency removed
 
