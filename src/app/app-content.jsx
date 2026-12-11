@@ -26,7 +26,7 @@ import '../components/bot-notification/bot-notification.scss';
 
 const AppContent = observer(() => {
     const [is_api_initialized, setIsApiInitialized] = React.useState(false);
-    const [is_loading, setIsLoading] = React.useState(true);
+    const [is_loading, setIsLoading] = React.useState(false);
 
     const store = useStore();
     const { app, transactions, common, client } = store;
@@ -160,9 +160,9 @@ const AppContent = observer(() => {
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [is_api_initialized, client.loginid]);
 
-    if (common?.error) return null;
+    // if (common?.error) return null;
 
-    return is_loading ? (
+    false && is_loading ? (
         <ChunkLoader message={localize('Initializing Deriv Bot account...')} />
     ) : (
         <AuthLoadingWrapper>
