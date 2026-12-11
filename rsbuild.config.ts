@@ -46,7 +46,8 @@ export default defineConfig({
         },
     },
     output: {
-        copy: [
+    assetPrefix: '/',
+    copy: [
             {
                 from: 'node_modules/@deriv-com/smartcharts-champion/dist/*',
                 to: 'js/smartcharts/[name][ext]',
