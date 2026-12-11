@@ -1,8 +1,0 @@
-{
-  "rewrites": [
-    {
-      "source": "/((?!static|assets|js|css|images|fonts|favicon\\.ico).*)",
-      "destination": "/index.html"
-    }
-  ]
-}
